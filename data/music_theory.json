@@ -1,0 +1,128 @@
+[
+    {
+        "category": "======= KEY SIGNATURES =======",
+        "question": "What is the key signature of Bb major?",
+        "choices": ["2 flats", "2 sharps", "1 flat", "1 sharp"],
+        "answer": 0,
+        "explanation": "The key signature of Bb major consists of 2 flats: Bb and Eb."
+    },
+    {
+        "category": "======= DYNAMICS =======",
+        "question": "What does 'forte' mean in music?",
+        "choices": ["Soft", "Fast", "Loud", "Slow"],
+        "answer": 2,
+        "explanation": "'Forte' is an Italian term used in music to indicate that a passage should be played loudly."
+    },
+    {
+        "category": "======= INTERVALS =======",
+        "question": "What is the interval between C and E?",
+        "choices": ["Major third", "Minor third", "Perfect fourth", "Perfect fifth"],
+        "answer": 0,
+        "explanation": "The interval between C and E is a major third, as it consists of four semitones."
+    },
+    {
+        "category": "======= TIME SIGNATURES =======",
+        "question": "What is the time signature of 3/4?",
+        "choices": ["Three beats per measure, quarter note gets the beat", "Four beats per measure, quarter note gets the beat", "Two beats per measure, half note gets the beat", "Six beats per measure, eighth note gets the beat"],
+        "answer": 0,
+        "explanation": "The time signature of 3/4 indicates that there are three beats in each measure and the quarter note gets one beat."
+    },
+    {
+        "category": "======= Music Theory Basics =======",
+        "question": "How many half steps are in an octave?",
+        "choices": ["6", "8", "12", "24"],
+        "answer": 2,
+        "explanation": "An octave consists of 12 half steps, which is the distance between one musical pitch and another with double its frequency."
+    },
+    {
+        "category": "======= INTERVALS =======",
+        "question": "What is the interval between C and G?",
+        "choices": ["Perfect fourth", "Perfect fifth", "Major third", "Minor third"],
+        "answer": 1,
+        "explanation": "The interval between C and G is a perfect fifth, as it consists of seven semitones."
+    },
+    {
+        "category": "======= DYNAMICS =======",
+        "question": "What does 'piano' mean in music?",
+        "choices": ["Soft", "Fast", "Loud", "Slow"],
+        "answer": 0,
+        "explanation": "'Piano' is an Italian term used in music to indicate that a passage should be played softly."
+    },
+    {
+        "category": "======= KEY SIGNATURES =======",
+        "question": "What is the key signature of F major?",
+        "choices": ["1 flat", "1 sharp", "2 flats", "2 sharps"],
+        "answer": 0,
+        "explanation": "The key signature of F major consists of 1 flat: Bb."
+    },
+    {
+        "category": "======= INTERVALS =======",
+        "question": "What is the interval between C and D?",
+        "choices": ["Major second", "Minor second", "Perfect fourth", "Perfect fifth"],
+        "answer": 0,
+        "explanation": "The interval between C and D is a major second, as it consists of two semitones."
+    },
+    {
+        "category": "======= TIME SIGNATURES =======",
+        "question": "What is the time signature of 2/2?",
+        "choices": ["Four beats per measure, quarter note gets the beat", "Three beats per measure, quarter note gets the beat", "Two beats per measure, half note gets the beat", "Six beats per measure, eighth note gets the beat"],
+        "answer":2,
+        "explanation": "The time signature of 2/2 indicates that there are two beats in each measure and the half note gets one beat."
+    },
+    {
+        "category": "======= Music Theory Basics =======",
+        "question": "How many semitones are in a major third?",
+        "choices": ["2", "3", "4", "5"],
+        "answer": 2,
+        "explanation": "A major third consists of 4 semitones, which is the distance between two musical pitches that are four half steps apart."
+    },
+    {
+        "category": "======= KEY SIGNATURES =======",
+        "question": "What is the key signature of D major?",
+        "choices": ["2 sharps", "2 flats", "1 sharp", "1 flat"],
+        "answer": 0,
+        "explanation": "The key signature of D major consists of 2 sharps: F# and C#."
+    },
+    {
+        "category": "======= INTERVALS =======",
+        "question": "What is the interval between C and F?",
+        "choices": ["Perfect fourth", "Perfect fifth", "Major third", "Minor third"],
+        "answer": 0,
+        "explanation": "The interval between C and F is a perfect fourth, as it consists of five semitones."
+    },
+    {
+        "category": "======= TEMPO ======",
+        "question": "What does 'allegro' mean in music?",
+        "choices": ["Soft", "Fast", "Loud", "Slow"],
+        "answer": 1,
+        "explanation": "'Allegro' is an Italian term used in music to indicate that a passage should be played at a fast tempo."
+    },
+    {
+        "category": "======= TIME SIGNATURES =======",
+        "question": "What is the time signature of 6/8?",
+        "choices": ["Three beats per measure, quarter note gets the beat", "Four beats per measure, quarter note gets the beat", "Two beats per measure, half note gets the beat", "Six beats per measure, eighth note gets the beat"],
+        "answer": 3,
+        "explanation": "The time signature of 6/8 indicates that there are six beats in each measure and the eighth note gets one beat."
+    },
+    {
+        "category": "======= Music Theory Basics =======",
+        "question": "How many semitones are in a minor third?",
+        "choices": ["2", "3", "4", "5"],
+        "answer": 1,
+        "explanation": "A minor third consists of 3 semitones, which is the distance between two musical pitches that are three half steps apart."
+    },
+    {
+        "category": "======= KEY SIGNATURES =======",
+        "question": "What is the key signature of G major?",
+        "choices": ["1 sharp", "1 flat", "2 sharps", "2 flats"],
+        "answer": 0,
+        "explanation": "The key signature of G major consists of 1 sharp: F#."
+    },
+    {
+        "category": "======= INTERVALS =======",
+        "question": "What is the interval between C and A?",
+        "choices": ["Major sixth", "Minor sixth", "Perfect fifth", "Perfect fourth"],
+        "answer": 0,
+        "explanation": "The interval between C and A is a major sixth, as it consists of nine semitones."
+    }
+]

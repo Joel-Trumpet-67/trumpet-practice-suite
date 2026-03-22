@@ -3,7 +3,8 @@
     "allow": [
       "Bash(pip install:*)",
       "Bash(python -c \":*)",
-      "Bash(python -m pip install colorama -q)"
+      "Bash(python -m pip install colorama -q)",
+      "WebFetch(domain:terminalcraft.hackclub.com)"
     ]
   }
 }

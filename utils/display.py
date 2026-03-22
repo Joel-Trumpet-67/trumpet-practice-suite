@@ -24,6 +24,17 @@ def print_banner():
     print(Fore.CYAN + " +" + "-" * width + "+")
     print()
 
+def print_header(title):
+    width = 56
+    print()
+    print(Fore.CYAN + " +" + "-" * width + "+")
+    print(Fore.CYAN + " |" + Fore.YELLOW + title.center(width) + Fore.CYAN + "|")
+    print(Fore.CYAN + " +" + "-" * width + "+")
+    print()
+
+def print_divider():
+    print(Fore.WHITE + " +" + "-" * 56 + "+")
+
 def print_menu_item(number, label):
     print(Fore.GREEN + f" [{number}] " + Fore.WHITE + label)
 
@@ -34,7 +45,7 @@ def print_error(msg):
     print(Fore.RED + " [!!] " + msg)
 
 def print_info(msg):
-    print(Fore.WHITE +" " + "_" * 58)
+    print(Fore.CYAN + " [i] " + msg)
 
 def prompt(label):
-    return input(Fore.Yellow + f" >>{label}: " + Fore.WHITE)
+    return input(Fore.YELLOW + f" >>{label}: " + Fore.WHITE)

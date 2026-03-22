@@ -2,7 +2,7 @@ from utils.display import print_header, print_menu_item, print_success, print_in
 
 from modules.logger import log_session, view_sessions  
 from modules.quiz import run_quiz, view_scores
-from modules.metronome import run_metronome
+from modules.metronome import start_metronome
 
 def main_menu():
     while True:
@@ -27,7 +27,7 @@ def main_menu():
         elif choice == "4":
             view_scores()
         elif choice == "5":
-            run_metronome()
+            start_metronome()
         elif choice == "0":
             print_success("Goodbye! Keep practicing and making music!")
             break
